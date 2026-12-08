@@ -341,8 +341,8 @@ importers:
         specifier: ^0.23.0
         version: 0.23.7(oxc-resolver@11.24.2)(typescript@7.0.2)
       type-plus:
-        specifier: 8.0.1
-        version: 8.0.1(typescript@7.0.2)
+        specifier: 8.0.2
+        version: 8.0.2(typescript@7.0.2)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -4608,6 +4608,15 @@ packages:
       typescript:
         optional: true
 
+  type-plus@8.0.2:
+    resolution: {integrity: sha512-Y0Eys26vKdGKpBeq9oltixF+PSd1S4JQn55CrbM/Emp1TV4uOid/KuGGf/sB66N61JU1nTJgJMGwOGDBX1mIgg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      typescript: '>= 5.4.0'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
   typesafe-path@0.2.2:
     resolution: {integrity: sha512-OJabfkAg1WLZSqJAJ0Z6Sdt3utnbzr/jh+NAHoyWHJe8CMSy79Gm085094M9nvTPy22KzTVn5Zq5mbapCI/hPA==}
 
@@ -7298,7 +7307,7 @@ snapshots:
       path-equal: 1.2.9
       satisfier: 5.4.6
       tersify: 4.0.9
-      type-plus: 8.0.1(typescript@7.0.2)
+      type-plus: 8.0.2(typescript@7.0.2)
     transitivePeerDependencies:
       - typescript
 
@@ -9269,6 +9278,12 @@ snapshots:
       '@turbo/windows-arm64': 2.11.13
 
   type-plus@8.0.1(typescript@7.0.2):
+    dependencies:
+      unpartial: 1.0.8
+    optionalDependencies:
+      typescript: 7.0.2
+
+  type-plus@8.0.2(typescript@7.0.2):
     dependencies:
       unpartial: 1.0.8
     optionalDependencies:
