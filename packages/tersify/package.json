@@ -81,7 +81,7 @@
 	},
 	"devDependencies": {
 		"@repobuddy/rolldown-inline-type-exports": "^1.0.0",
-		"@repobuddy/storybook": "^2.33.4",
+		"@repobuddy/storybook": "^3.0.0",
 		"@repobuddy/typescript": "^2.2.2",
 		"@size-limit/esbuild-why": "^13.0.3",
 		"@size-limit/preset-small-lib": "^13.0.3",
