@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config'
 
 export default defineConfig({
 	site: 'https://cyberuni.github.io',
-	base: '/tersify/',
+	base: process.env.SITE_BASE ?? '/tersify/',
 	vite: {
 		plugins: [tailwindcss()]
 	},
