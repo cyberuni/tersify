@@ -341,8 +341,8 @@ importers:
         specifier: ^0.23.0
         version: 0.23.7(oxc-resolver@11.24.2)(typescript@7.0.2)
       type-plus:
-        specifier: 8.0.2
-        version: 8.0.2(typescript@7.0.2)
+        specifier: 8.0.3
+        version: 8.0.3(typescript@7.0.2)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -3232,6 +3232,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -4608,8 +4609,8 @@ packages:
       typescript:
         optional: true
 
-  type-plus@8.0.2:
-    resolution: {integrity: sha512-Y0Eys26vKdGKpBeq9oltixF+PSd1S4JQn55CrbM/Emp1TV4uOid/KuGGf/sB66N61JU1nTJgJMGwOGDBX1mIgg==}
+  type-plus@8.0.3:
+    resolution: {integrity: sha512-0uC6w43BvlHUpcaAOuYIx3vdKO2qPqcSFzVKfWoJTGGoBVYgVzSE/KgGwylvxAj0WCzrWx05M2XPkiXDcFqgHw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       typescript: '>= 5.4.0'
@@ -7307,7 +7308,7 @@ snapshots:
       path-equal: 1.2.9
       satisfier: 5.4.6
       tersify: 4.0.9
-      type-plus: 8.0.2(typescript@7.0.2)
+      type-plus: 8.0.3(typescript@7.0.2)
     transitivePeerDependencies:
       - typescript
 
@@ -9283,7 +9284,7 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-  type-plus@8.0.2(typescript@7.0.2):
+  type-plus@8.0.3(typescript@7.0.2):
     dependencies:
       unpartial: 1.0.8
     optionalDependencies:
